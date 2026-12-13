@@ -103,5 +103,10 @@
     { "name": "七七影视", "url": "https://www.qiqidys.com/api.php/provide/vod", "isAdult": false },
     { "name": "影视工厂", "url": "https://cj.lziapi.com/api.php/provide/vod", "isAdult": false },
     { "name": "饭团影视", "url": "https://www.fantuan.tv/api.php/provide/vod", "isAdult": false }
+    { "name": "TV-U酷资源备用", "url": "https://api.ukuapi.com/api.php/provide/vod", "isAdult": false },
+    { "name": "TV-电影天堂备用", "url": "https://caiji.dyttzyapi.com/api.php/provide/vod", "isAdult": false },
+    { "name": "TV-极速资源备用", "url": "https://jszyapi.com/api.php/provide/vod", "isAdult": false },
+    { "name": "TV-爱奇艺资源", "url": "https://iqiyizyapi.com/api.php/provide/vod", "isAdult": false },
+    { "name": "TV-豪华资源备用", "url": "https://hhzyapi.com/api.php/provide/vod", "isAdult": false }
   ]
 }
